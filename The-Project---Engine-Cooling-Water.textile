@@ -7,7 +7,7 @@
 
 • Title of the project: Engine Cooling Water System
 
-• Description: As we know, before entering the engine, engine cooling water should be pre-heated until it reaches temperature around 55-65 Celsius depend on the engine. After the cooling water reaches a certain level between 55-65, the engine cooling water can be pumped into engine as a cooler for engine to avoid engine overheating. So, for this project, we will need Temperature Sensors. In addition, there will be 2 additional further step in this project:
+• Description: As we know, before entering the engine, engine cooling water should be pre-heated until it reaches temperature around 55-65 Celsius depend on the engine. After the cooling water level and temperature reaches a certain level, the engine cooling water can be pumped into engine as a cooler for engine to avoid engine overheating. In addition, there will be 2 additional further step in this project:
 
 1. First step,  the water level sensor will measure the level, if the water level reach the minimum required level, then we can continue to the next step. If not, the pump will keep pumping the water to the tank.
 
