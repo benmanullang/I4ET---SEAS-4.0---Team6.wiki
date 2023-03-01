@@ -15,4 +15,4 @@
 
 Further Options: If it is possible, we want to drill a hole which represents the connection to inlet of main engine cooling water and if the water temperature sensor reading is 60 Celsius, it will turn off the heater and open the valve.
 
-• Required sensors: Level sensors (2 pieces) & Temperature sensors (2 pieces),LED Light
+• Required sensors: Level sensors (2 pieces) & Temperature sensors (2 pieces),3 LED Light
