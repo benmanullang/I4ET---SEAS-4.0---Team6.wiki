@@ -1,0 +1,14 @@
+• Members of the group:
+* Aimen Kherief,  
+* Benhard Manullang,
+* Oguz Kagan Bozali,
+* Ufuk Aydogan.
+
+
+• Title of the project: Engine Cooling Water System
+
+• Description: As we know, before entering the engine, engine cooling water should be pre-heated until it reaches temperature around 55-65 Celsius depend on the engine. After the cooling water reaches a certain level between 55-65, the engine cooling water can be pumped into engine as a cooler for engine to avoid engine overheating. So, for this project, we will need Temperature Sensors. In addition, there will be 2 additional further scenarios in this project:
+1. First scenarios, if the water temperature sensor reading is less then 55 Celsius, it will turn on the heater to warm up the engine cooling water.
+2. Second scenarios, if it is possible, we want to drill a hole which represents the connection to inlet of main engine cooling water and if the water temperature sensor reading is 60 Celsius, it will turn off the heater and open the valve/engine cooling feed pump and start to pump the water.
+
+• Required sensors: Level sensors (2 pieces) & Temperature sensors (2 pieces)
