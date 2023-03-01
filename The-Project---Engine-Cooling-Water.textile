@@ -7,12 +7,12 @@
 
 • Title of the project: Engine Cooling Water System
 
-• Description: As we know, before entering the engine, engine cooling water should be pre-heated until it reaches temperature around 55-65 Celsius depend on the engine. After the cooling water level and temperature reaches a certain level, the engine cooling water can be pumped into engine as a cooler for engine to avoid engine overheating. In addition, there will be 2 additional further step in this project:
+• Description: As we know, before entering the engine, the system has to collect data from water level first and when it reaches to enough level system continues with detecting temperature processes. Engine cooling water should be pre-heated until it reaches temperature around 55-65 Celsius depend on the engine. After the cooling water level and temperature reaches a certain level, the engine cooling water can be pumped into engine as a cooler for engine to avoid engine overheating. In addition, there will be 2 step in this project:
 
-1. First step,  the water level sensor will measure the level, if the water level reach the minimum required level, then we can continue to the next step. If not, the pump will keep pumping the water to the tank.
+1. First step, the water level sensor will measure the level, if the water level reach the minimum required level, then we can continue to the next step. If not, the pump will keep pumping the water to the tank when the amount of the water that pumped in the system is enough,LED lights going to turn on and alert the system.
 
-2. Second step, after we have the water level as required, the temperature sensor will read the temperature of the water. If the reading is less then 55 Celsius, it will turn on the heater to warm up the engine cooling water. 
+2. Second step, after we have the water level as required, the temperature sensor will read the temperature of the water. If the reading is less then 55 Celsius, it will turn on the heater to warm up the engine cooling water and same like water level it gives LED light alert. 
 
-Further Options: If it is possible, we want to drill a hole which represents the connection to inlet of main engine cooling water and if the water temperature sensor reading is 60 Celsius, it will turn off the heater and open the valve.
+Last Step: After the system satisfies both water level and temperature conditions, we were planning to use actuators to open gate and connect to system to others with pump but because of the lack of sensors we want to continue with LED lights. Practically LED lights will turn on and inform the system has satisfied in order to represent actuator.
 
 • Required sensors: Level sensors (2 pieces) & Temperature sensors (2 pieces),3 LED Light
